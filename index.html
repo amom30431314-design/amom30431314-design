@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Kumar | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 20px;
+      background: #1e293b;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #38bdf8;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      color: #cbd5e1;
+      margin-top: 8px;
+    }
+
+    .contact-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 22px;
+    }
+
+    .contact-bar a {
+      background: #0f172a;
+      color: #38bdf8;
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      border: 1px solid #334155;
+      transition: all 0.2s ease;
+    }
+
+    .contact-bar a:hover {
+      border-color: #38bdf8;
+      background: #1e293b;
+    }
+
+    section {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: #38bdf8;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #334155;
+      padding-bottom: 8px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px 30px;
+    }
+
+    .skill-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 10px;
+      background: #334155;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress {
+      height: 100%;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      border-radius: 999px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #334155;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+    }
+
+    .project-card h3 {
+      color: #f8fafc;
+      margin-bottom: 8px;
+      font-size: 1.12rem;
+    }
+
+    .project-card p {
+      color: #94a3b8;
+      font-size: 0.93rem;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: #38bdf8;
+      background: #1e293b;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Aman Kumar</h1>
+      <p>BTech in Computer Science &amp; Engineering (CSE)</p>
+      <div class="contact-bar">
+        <a href="mailto:amom30431314@gmail.com">amom30431314@gmail.com</a>
+        <a href="tel:+918102083119">+91 8102083119</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Aman Kumar, a BTech CSE student blending software development and data science
+        with 3D visualization, game environments, and visual storytelling. I enjoy building
+        clean web interfaces, data-driven models, and immersive 3D &amp; motion graphics projects.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical &amp; Creative Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-header">
+            <span>HTML &amp; CSS</span>
+            <span>88%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 88%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Python</span>
+            <span>85%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Premiere Pro</span>
+            <span>84%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 84%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Blender</span>
+            <span>82%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 82%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>After Effects</span>
+            <span>80%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Data Science</span>
+            <span>78%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 78%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>C Programming</span>
+            <span>76%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 76%;"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Unreal Engine</span>
+            <span>74%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 74%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Predictive Data Analytics Dashboard</h3>
+          <p>Exploratory data analysis and predictive modeling pipeline built to uncover trends and visualize key metrics.</p>
+          <span class="tag">Python • Data Science</span>
+        </div>
+
+        <div class="project-card">
+          <h3>3D Interactive Environment Showcase</h3>
+          <p>Custom 3D architectural and game-ready scene featuring realistic lighting, textures, and real-time navigation.</p>
+          <span class="tag">Blender • Unreal Engine</span>
+        </div>
+
+        <div class="project-card">
+          <h3>Motion Graphics &amp; VFX Showreel</h3>
+          <p>Dynamic video montage combining smooth transitions, color grading, and 3D composited visual effects.</p>
+          <span class="tag">After Effects • Premiere Pro</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Aman Kumar. All Rights Reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
